@@ -1,9 +1,4 @@
-﻿/* ============================================================
-   Etapa 3 - CRUD de usuarios
-   Amplia la tabla Usuarios y crea Domicilios y MetodosPago.
-   Ejecutar en SSMS conectado como sa, DESPUES de crear_base_datos.sql.
-   Se puede ejecutar varias veces sin romper nada.
-   ============================================================ */
+﻿
 
 USE LoginDB;
 GO
